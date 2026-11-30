@@ -1,0 +1,2 @@
+# SKT-ALEPH-ZIP
+SKT ALEPH 수료과정 
